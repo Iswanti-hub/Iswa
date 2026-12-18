@@ -1,0 +1,85 @@
+{
+  "_meta": {
+    "schema_version": "1.0.0",
+    "generated_by": "template",
+    "last_updated": null,
+    "operator": "<<OPERATOR_NAME>>",
+    "operator_email": "operator@example.com",
+    "dashboard_url": ""
+  },
+  "budget": {
+    "total_usd": 0,
+    "spent_usd": 0,
+    "remaining_usd": 0,
+    "utilization_pct": 0,
+    "reset_date": null,
+    "warning_threshold_pct": 80,
+    "breakdown": {
+      "ceo_agent_usd": 0,
+      "cto_agent_usd": 0,
+      "cmo_agent_usd": 0,
+      "coo_agent_usd": 0,
+      "cfr_agent_usd": 0
+    }
+  },
+  "businesses": [],
+  "agents": [
+    {
+      "role": "CEO",
+      "model": "claude-opus-4-7",
+      "status": "idle",
+      "runs_total": 0,
+      "cost_usd_total": 0,
+      "last_run": null,
+      "schedule": "daily 09:00 JST heartbeat"
+    },
+    {
+      "role": "CTO",
+      "model": "claude-sonnet-4-6",
+      "status": "idle",
+      "runs_total": 0,
+      "cost_usd_total": 0,
+      "last_run": null,
+      "schedule": "on-demand"
+    },
+    {
+      "role": "CMO",
+      "model": "claude-sonnet-4-6",
+      "status": "idle",
+      "runs_total": 0,
+      "cost_usd_total": 0,
+      "last_run": null,
+      "schedule": "on-demand"
+    },
+    {
+      "role": "COO",
+      "model": "claude-sonnet-4-6",
+      "status": "idle",
+      "runs_total": 0,
+      "cost_usd_total": 0,
+      "last_run": null,
+      "schedule": "daily 21:00 JST heartbeat"
+    },
+    {
+      "role": "CFO",
+      "model": "claude-sonnet-4-6",
+      "status": "idle",
+      "runs_total": 0,
+      "cost_usd_total": 0,
+      "last_run": null,
+      "schedule": "weekly revenue report"
+    }
+  ],
+  "recent_activity": [],
+  "summary": {
+    "total_businesses": 0,
+    "active_businesses": 0,
+    "total_experiments": 0,
+    "running_experiments": 0,
+    "completed_experiments": 0,
+    "agents_online": 5,
+    "budget_spent_pct": 0,
+    "total_revenue_usd": 0,
+    "strategy_note": ""
+  }
+}
